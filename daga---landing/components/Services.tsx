@@ -108,4 +108,18 @@ export const Services: React.FC = () => {
 
           <ServiceTier 
             title="CATALOGO DE BEATS"
-            description="Acceso inmediato a ritmos de alta fidelidad. Selección estratégi
+            description="Acceso inmediato a ritmos de alta fidelidad. Selección estratégica."
+            icon={<Headphones className="w-7 h-7 text-yellow-400" />}
+            href="https://www.instagram.com/estoesdaga?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+            features={[
+              "Licencias instantáneas",
+              "Alta calidad de audio",
+              "Diversidad de formatos",
+              "Soporte técnico directo"
+            ]}
+          />
+        </div>
+      </div>
+    </section>
+  );
+};
