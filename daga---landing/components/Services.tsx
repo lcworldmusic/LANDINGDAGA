@@ -81,7 +81,7 @@ export const Services: React.FC = () => {
             title="CATALOGO DE SONIDOS"
             description="Producción a medida basada en tu identidad artística. Sonido exclusivo."
             icon={<Sliders className="w-7 h-7 text-yellow-400" />}
-            href="https://forms.gle/SMUSZavo6ctfoSph6"
+            href="https://www.instagram.com/estoesdaga?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
             features={[
               "Composición exclusiva",
               "Arreglos estructurales",
@@ -95,7 +95,7 @@ export const Services: React.FC = () => {
             title="Canción Completa"
             description="El estándar de producción del estudio. De la idea al master final."
             icon={<Mic2 className="w-7 h-7" />}
-            href="https://forms.gle/UHv4aLaj7bDGYGDQ6"
+            href="https://www.instagram.com/estoesdaga?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
             recommended={true}
             features={[
               "Grabación y Coaching Vocal",
@@ -108,18 +108,4 @@ export const Services: React.FC = () => {
 
           <ServiceTier 
             title="CATALOGO DE BEATS"
-            description="Acceso inmediato a ritmos de alta fidelidad. Selección estratégica."
-            icon={<Headphones className="w-7 h-7 text-yellow-400" />}
-            href="https://forms.gle/2u6LNotGg6gYuCom8"
-            features={[
-              "Licencias instantáneas",
-              "Alta calidad de audio",
-              "Diversidad de formatos",
-              "Soporte técnico directo"
-            ]}
-          />
-        </div>
-      </div>
-    </section>
-  );
-};
+            description="Acceso inmediato a ritmos de alta fidelidad. Selección estratégi
